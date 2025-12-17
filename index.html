@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Global Chat</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="usernameBox" class="overlay">
+  <div class="username-card">
+    <h3>Enter Username</h3>
+    <input id="usernameInput" placeholder="Your name">
+    <button id="saveUsername">Continue</button>
+  </div>
+</div>
+
+<div class="chat-box">
+  <h2>🌍 Global Chat</h2>
+  <div id="messages"></div>
+
+  <div class="input-area">
+    <input id="messageInput" placeholder="Type message..." />
+    <button id="sendBtn">Send</button>
+  </div>
+</div>
+
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-database-compat.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

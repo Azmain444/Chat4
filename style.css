@@ -1,0 +1,106 @@
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  height: 100vh;
+  background: linear-gradient(135deg, #000428, #004e92);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Username overlay */
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 10;
+}
+
+.username-card {
+  background: #111;
+  padding: 20px;
+  border-radius: 10px;
+  color: white;
+  animation: pop 0.3s ease;
+}
+
+@keyframes pop {
+  from { transform: scale(0.8); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+.chat-box {
+  width: 360px;
+  height: 520px;
+  background: rgba(0,0,0,0.45);
+  border-radius: 12px;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  color: white;
+}
+
+#messages {
+  flex: 1;
+  overflow-y: auto;
+  margin-bottom: 10px;
+}
+
+.msg {
+  background: white;
+  color: black;
+  padding: 6px 8px;
+  border-radius: 8px;
+  margin-bottom: 6px;
+  animation: fadeIn 0.2s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.username {
+  font-size: 12px;
+  color: #555;
+}
+
+.reactions {
+  display: flex;
+  gap: 6px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.delete {
+  color: red;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.input-area {
+  display: flex;
+  gap: 6px;
+}
+
+input {
+  flex: 1;
+  padding: 8px;
+  border-radius: 6px;
+  border: none;
+}
+
+button {
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: none;
+  background: #00d4ff;
+  cursor: pointer;
+}
